@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #f1f3f6;
+  font-family: 'Inter', Roboto, 'Segoe UI', sans-serif;
+  color: #212121;
+}
+
+/* Custom Flipkart-like utilities */
+html, body {
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+}
